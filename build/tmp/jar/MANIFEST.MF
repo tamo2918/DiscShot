@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Specification-Title: autocompress
+Specification-Vendor: autocompressexample
+Specification-Version: 1
+Implementation-Title: autocompress
+Implementation-Version: 1.0.0
+Implementation-Vendor: autocompressexample
+Implementation-Timestamp: 2025-12-16T11:50:57+0900
+

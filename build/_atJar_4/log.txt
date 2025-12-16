@@ -1,0 +1,7 @@
+Java Launcher: /usr/lib/jvm/java-17-openjdk/bin/java
+Arguments: '--inJar, /home/tatsuki/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.2.0/forge-1.20.1-47.2.0-injected.jar, --outJar, /home/tatsuki/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.2.0_mapped_official_1.20.1/forge-1.20.1-47.2.0_mapped_official_1.20.1.jar, --logFile, accesstransform.log, --atFile, /home/tatsuki/ドキュメント/MiniShot/build/_atJar_4/parent_at.cfg'
+Classpath:
+ - /home/tatsuki/.gradle/caches/forge_gradle/maven_downloader/net/minecraftforge/accesstransformers/8.2.1/accesstransformers-8.2.1-fatjar.jar
+Working directory: /home/tatsuki/ドキュメント/MiniShot/build/_atJar_4
+Main class: net.minecraftforge.accesstransformer.TransformerProcessor
+====================================

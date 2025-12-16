@@ -1,0 +1,18 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All rights reserved"
+issueTrackerURL="http://my.issue.tracker/"
+showAsResourcePack=false
+
+[[mods]]
+modId="autocompress"
+version="1.0.0"
+displayName="Auto Compress"
+updateJSONURL="http://my.versions.json"
+displayURL="http://example.com/"
+logoFile="examplemod.png"
+credits="Thanks for this example mod."
+authors="Author"
+description='''
+Takes screenshots and compresses them to under 10MB.
+'''
